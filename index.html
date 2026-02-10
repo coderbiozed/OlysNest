@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyNest Khulna | Premium Female Bachelor Living</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --primary: #ec4899;
+            --secondary: #8b5cf6;
+        }
+
+        body {
+            font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #fce7f3 0%, #f3e8ff 50%, #e0e7ff 100%);
+        }
+
+        .accent-gradient {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .map-hotspot {
+            transition: all 0.3s ease;
+        }
+
+        .map-hotspot:hover {
+            fill: var(--primary) !important;
+            filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.6));
+            cursor: pointer;
+        }
+
+        [lang="bn"] { display: none; }
+        body.lang-bn [lang="en"] { display: none; }
+        body.lang-bn [lang="bn"] { display: inline-block; }
+        body.lang-bn .flex[lang="bn"] { display: flex; }
+    </style>
+</head>
+<body class="gradient-bg text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-morphism shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold accent-gradient">CozyNest <span class="text-sm font-light text-slate-500">Khulna</span></div>
+            
+            <div class="hidden md:flex space-x-6 font-medium items-center">
+                <a href="#home" class="hover:text-pink-500">
+                    <span lang="en">Home</span><span lang="bn">হোম</span>
+                </a>
+                <a href="#locations" class="hover:text-pink-500">
+                    <span lang="en">Locations</span><span lang="bn">লোকেশন</span>
+                </a>
+                <a href="#meals" class="hover:text-pink-500">
+                    <span lang="en">Meals</span><span lang="bn">খাবার</span>
+                </a>
+                <a href="#sub-nest" class="hover:text-pink-500">
+                    <span lang="en">Sub-Nest</span><span lang="bn">সাব-নেস্ট</span>
+                </a>
+                
+                <!-- Language Switcher -->
+                <button onclick="toggleLanguage()" class="bg-white border border-slate-200 px-3 py-1 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-slate-50">
+                    <i class="fas fa-globe text-indigo-500"></i>
+                    <span id="lang-text">বাংলা</span>
+                </button>
+
+                <a href="#contact" class="bg-pink-500 text-white px-5 py-2 rounded-full hover:bg-pink-600 transition shadow-lg shadow-pink-200">
+                    <span lang="en">Book Room</span><span lang="bn">রুম বুক করুন</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <span class="bg-pink-100 text-pink-600 px-4 py-1 rounded-full text-sm font-semibold uppercase tracking-wider">
+                    <span lang="en">Only for Girls in Khulna</span>
+                    <span lang="bn">শুধুমাত্র মেয়েদের জন্য (খুলনা)</span>
+                </span>
+                <h1 class="text-5xl md:text-6xl font-bold mt-6 leading-tight">
+                    <span lang="en">Live safely in <span class="accent-gradient">Khulna City.</span></span>
+                    <span lang="bn">খুলনা শহরে থাকুন <span class="accent-gradient">নিরাপদ ও শান্তিতে।</span></span>
+                </h1>
+                <p class="text-lg text-slate-600 mt-6 max-w-lg">
+                    <span lang="en">Designed for students of KU, KUET, and working professionals. Safe, secure, and all-inclusive.</span>
+                    <span lang="bn">খুবি, কুয়েট শিক্ষার্থী এবং চাকুরিজীবী নারীদের জন্য পরিকল্পিত। নিরাপদ এবং সকল সুবিধাসম্পন্ন আবাসন।</span>
+                </p>
+                <div class="mt-10 flex gap-4">
+                    <a href="#locations" class="bg-indigo-600 text-white px-8 py-3 rounded-xl hover:shadow-lg transition">
+                        <span lang="en">See Locations</span><span lang="bn">লোকেশন দেখুন</span>
+                    </a>
+                    <a href="#meals" class="bg-white border border-pink-200 px-8 py-3 rounded-xl hover:bg-pink-50 transition">
+                        <span lang="en">Meal Menu</span><span lang="bn">খাবারের তালিকা</span>
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="w-full h-[400px] bg-white rounded-[2rem] shadow-2xl overflow-hidden border-8 border-white">
+                    <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Room" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Map Section -->
+    <section id="locations" class="py-20 bg-white/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span lang="en">Our Areas in <span class="text-pink-500">Khulna</span></span>
+                    <span lang="bn">খুলনায় আমাদের <span class="text-pink-500">শাখা সমূহ</span></span>
+                </h2>
+                <p class="text-slate-600">
+                    <span lang="en">Choose your nest near your institution or workplace.</span>
+                    <span lang="bn">আপনার প্রতিষ্ঠান বা কর্মস্থলের কাছেই বেছে নিন আপনার ঠিকানা।</span>
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <!-- Area Card 1 -->
+                <div onclick="updateMap('zero-point')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md cursor-pointer border-b-4 border-pink-500 transition">
+                    <h3 class="font-bold text-xl">Zero Point / KU</h3>
+                    <p class="text-sm text-slate-500 mt-2">
+                        <span lang="en">Best for Khulna University students. Near the highway.</span>
+                        <span lang="bn">খুলনা বিশ্ববিদ্যালয় শিক্ষার্থীদের জন্য সেরা। হাইওয়ের পাশেই।</span>
+                    </p>
+                </div>
+                <!-- Area Card 2 -->
+                <div onclick="updateMap('boyra')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md cursor-pointer border-b-4 border-indigo-500 transition">
+                    <h3 class="font-bold text-xl">Boyra / Gollamari</h3>
+                    <p class="text-sm text-slate-500 mt-2">
+                        <span lang="en">Central location, near Khulna Medical and shopping hubs.</span>
+                        <span lang="bn">শহরের প্রাণকেন্দ্রে, মেডিকেল কলেজ এবং শপিং মলের কাছে।</span>
+                    </p>
+                </div>
+                <!-- Area Card 3 -->
+                <div onclick="updateMap('fulbarigate')" class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md cursor-pointer border-b-4 border-purple-500 transition">
+                    <h3 class="font-bold text-xl">Fulbarigate / KUET</h3>
+                    <p class="text-sm text-slate-500 mt-2">
+                        <span lang="en">Ideally located for KUET students and professionals.</span>
+                        <span lang="bn">কুয়েট শিক্ষার্থী এবং চাকুরিজীবীদের জন্য আদর্শ স্থান।</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Google Map Iframe Container -->
+            <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white h-[450px]">
+                <iframe 
+                    id="khulna-map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14704.976077539008!2d89.53174205!3d22.80210345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff8553641b490f%3A0xc6a804797184693a!2sKhulna%20University!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Space Map (Original Feature Maintained) -->
+    <section id="space-details" class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                <span lang="en">Inside the <span class="text-pink-500">Nest</span></span>
+                <span lang="bn">নেস্টের <span class="text-pink-500">অন্দরমহল</span></span>
+            </h2>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="bg-white p-6 rounded-3xl shadow-lg">
+                    <svg viewBox="0 0 500 400" class="w-full h-auto">
+                        <rect x="10" y="10" width="480" height="380" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+                        <rect class="map-hotspot" x="30" y="30" width="200" height="150" fill="#fbcfe8" onclick="showInfo('Bedroom', 'Single/Shared rooms with AC and reading table.')" />
+                        <rect class="map-hotspot" x="240" y="30" width="230" height="220" fill="#e9d5ff" onclick="showInfo('Lounge', 'Community TV, high-speed WiFi, and indoor games.')" />
+                        <rect class="map-hotspot" x="30" y="190" width="200" height="180" fill="#ddd6fe" onclick="showInfo('Kitchen', 'Shared pantry with oven and filter.')" />
+                        <text x="130" y="110" text-anchor="middle" font-weight="bold">Sleep</text>
+                        <text x="355" y="145" text-anchor="middle" font-weight="bold">Chill</text>
+                        <text x="130" y="285" text-anchor="middle" font-weight="bold">Eat</text>
+                    </svg>
+                </div>
+                <div id="info-box" class="glass-morphism p-10 rounded-3xl border-2 border-pink-200">
+                    <h3 id="info-title" class="text-2xl font-bold text-pink-600">
+                        <span lang="en">Click Map to Explore</span><span lang="bn">বিস্তারিত জানতে ম্যাপে ক্লিক করুন</span>
+                    </h3>
+                    <p id="info-desc" class="text-slate-600 mt-4">...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Plan -->
+    <section id="meals" class="py-20 bg-white/40">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">
+                <span lang="en">Daily <span class="text-indigo-600">Meals</span></span>
+                <span lang="bn">দৈনিক <span class="text-indigo-600">খাবার</span></span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-md">
+                    <h3 class="text-xl font-bold mb-2"><span lang="en">Breakfast</span><span lang="bn">সকালের নাস্তা</span></h3>
+                    <p class="text-slate-500">Paratha, Dal/Vaji, Egg, Tea.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-md border-t-4 border-indigo-500">
+                    <h3 class="text-xl font-bold mb-2"><span lang="en">Lunch</span><span lang="bn">দুপুরের খাবার</span></h3>
+                    <p class="text-slate-500">Rice, Fish/Meat, Vorta, Daal.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-md">
+                    <h3 class="text-xl font-bold mb-2"><span lang="en">Dinner</span><span lang="bn">রাতের খাবার</span></h3>
+                    <p class="text-slate-500">Rice/Roti, Chicken/Veg, Daal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sub-Nest -->
+    <section id="sub-nest" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 italic">
+                <span lang="en">The <span class="text-pink-400">Sub-Nest</span> Feature</span>
+                <span lang="bn"><span class="text-pink-400">সাব-নেস্ট</span> সুবিধা</span>
+            </h2>
+            <p class="max-w-2xl mx-auto text-slate-300">
+                <span lang="en">Going home for semester break? Sublet your seat to a verified female guest and save on your monthly rent.</span>
+                <span lang="bn">সেমিস্টার ব্রেকে বাড়ি যাচ্ছেন? আপনার সিটটি অন্য কোনো ভেরিফাইড গেস্টকে সাবলেট দিন এবং ভাড়া সাশ্রয় করুন।</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 bg-white text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="font-bold text-xl accent-gradient">CozyNest Khulna</p>
+            <p class="mt-4 text-slate-500">Call: +880 1911 594822</p>
+            <p class="text-slate-400 text-sm mt-8">&copy; 2024 CozyNest. Khulna, Bangladesh.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Language Toggle Logic
+        let currentLang = 'en';
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'bn' : 'en';
+            document.body.className = currentLang === 'bn' ? 'lang-bn gradient-bg text-slate-800' : 'gradient-bg text-slate-800';
+            document.getElementById('lang-text').innerText = currentLang === 'en' ? 'বাংলা' : 'English';
+        }
+
+        // Map Update Logic
+        const mapUrls = {
+            'zero-point': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14704.976077539008!2d89.53174205!3d22.80210345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff8553641b490f%3A0xc6a804797184693a!2sKhulna%20University!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd',
+            'boyra': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14701.178877028143!2d89.5444908!3d22.8285511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff9aaac175812f%3A0x6b453e9860b73a4b!2sBoyra%2C%20Khulna!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd',
+            'fulbarigate': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.3411453267735!2d89.50020787593258!3d22.90071372076049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff90250965008b%3A0x9560f606371f4681!2sKUET!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd'
+        };
+
+        function updateMap(area) {
+            document.getElementById('khulna-map').src = mapUrls[area];
+        }
+
+        // Space Info Logic
+        function showInfo(title, desc) {
+            document.getElementById('info-title').innerText = title;
+            document.getElementById('info-desc').innerText = desc;
+        }
+
+        // Auto-animate on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(s => {
+            s.style.opacity = '0';
+            s.style.transform = 'translateY(20px)';
+            s.style.transition = 'all 0.6s ease-out';
+            observer.observe(s);
+        });
+    </script>
+</body>
+</html>
